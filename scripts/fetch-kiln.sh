@@ -3,7 +3,8 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DEST="${KILN_HOME:-$ROOT/vendor/kiln}"
-PIN="${KILN_PIN:-main}"
+# Pin last commit whose settings still include kiln-llama (main tracks Fornax/fornax-llama).
+PIN="${KILN_PIN:-651521a5}"
 
 if [[ -d "$DEST/.git" ]]; then
   echo "Updating $DEST @ $PIN"
