@@ -19,7 +19,7 @@ if (!kilnDir.directory) {
 }
 includeBuild(kilnDir) {
     dependencySubstitution {
-        substitute module('org.liberationdata.kiln:kiln-llama') using project(':kiln-llama')
-        substitute module('org.liberationdata.kiln:kiln-llama:0.1.0-SNAPSHOT') using project(':kiln-llama')
+        substitute module('org.kiln4j:kiln-llama') using project(':kiln-llama')
+        substitute module('org.kiln4j:kiln-llama:0.1.0-SNAPSHOT') using project(':kiln-llama')
     }
 }

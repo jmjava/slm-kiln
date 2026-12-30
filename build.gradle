@@ -23,7 +23,7 @@ def arch = System.getProperty('os.arch').replace('amd64', 'x86_64').replace('aar
 def nativeDir = new File(kilnHome, "build/native/${osName}-${arch}-${kilnBackend}")
 
 dependencies {
-    implementation 'org.liberationdata.kiln:kiln-llama:0.1.0-SNAPSHOT'
+    implementation 'org.kiln4j:kiln-llama:0.1.0-SNAPSHOT'
     implementation 'com.fasterxml.jackson.core:jackson-databind:2.19.2'
 
     testImplementation platform('org.junit:junit-bom:5.13.4')
