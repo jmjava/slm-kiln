@@ -17,4 +17,9 @@ if (!kilnDir.directory) {
         "or pass -Pkiln.home=/path/to/liberation-data/kiln"
     )
 }
-includeBuild(kilnDir)
+includeBuild(kilnDir) {
+    dependencySubstitution {
+        substitute module('org.kiln4j:kiln-llama') using project(':kiln-llama')
+        substitute module('org.kiln4j:kiln-llama:0.1.0-SNAPSHOT') using project(':kiln-llama')
+    }
+}
